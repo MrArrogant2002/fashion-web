@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* ---- VERAINE design tokens (Tailwind v4 CSS-first theme) ---- */
+@theme {
+  --color-paper: #f5f2ec;
+  --color-paper-dark: #ece6db;
+  --color-ink: #1c1a17;
+  --color-ink-soft: #57524b;
+  --color-line: #e2dbce;
+  --color-clay: #a9603f;
+  --color-clay-dark: #8f4f34;
+  --color-sage: #8b9080;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), ui-serif, Georgia, serif;
+
+  --tracking-luxe: 0.24em;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+  /* Thin, editorial focus ring for keyboard users. */
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+@layer utilities {
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  /* Uppercase eyebrow / label styling used throughout the store. */
+  .eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: var(--tracking-luxe);
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .hide-scrollbar {
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
