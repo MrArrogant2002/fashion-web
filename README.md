@@ -52,16 +52,15 @@ Requires Node.js 20.9+.
 
 ## ☁️ Deploy to Vercel (free)
 
-1. Push this repo to GitHub.
+1. Push this repo to GitHub — it is its own repository, so deploy from the root.
 2. On [vercel.com](https://vercel.com) → **New Project** → import the repo.
-3. **Important:** this app lives in a subfolder. Set **Root Directory** to
-   `UIandUX/proj1`.
-4. Framework preset auto-detects **Next.js**. Leave build/output defaults.
-5. Deploy. Vercel gives you a free `*.vercel.app` URL with HTTPS.
+3. Framework preset auto-detects **Next.js**; leave Root Directory and
+   build/output at their defaults.
+4. Deploy. Vercel gives you a free `*.vercel.app` URL with HTTPS.
 
 > No environment variables are required.
 
-**Live demo:** _add your Vercel URL here after deploying._
+**Live demo:** **<https://fashion-web-three.vercel.app/>**
 
 ## 📁 Structure
 
